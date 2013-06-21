@@ -9,11 +9,15 @@ A rough overview, of what works (or at least I think does)
  * Edit Name
 * Entries
  * Add/Remove/Move
- * Edit Title, Username, Password, URL
+ * Edit Title, Username, Password, URL, Notes, ~~Attachments~~
 * Clear pasteboard on quit/after timeout
+* Lock Database
+ * Manually, ~~on sleep, after idle time~~
 * Search for Username/Title/Url
+* ~~Support KeePassHttp~~
+* ~~Autotype~~
 
 ###UI
 
-* Drag'n'Drop of groups in outline
+* Drag'n'Drop of groups and entries.
 * Double click to quick copy entry values (Username,Password,URL)
