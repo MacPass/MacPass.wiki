@@ -18,8 +18,8 @@ A rough overview, of what works (or at least I think does)
 * Drag'n'Drop of groups and entries.
 * Double click to quick copy entry values (Username,Password,URL)
 * Lock Database
- * Manually, on sleep, ~~after idle time~~
-* ~~Password generator~~
+ * Manually, on sleep, after idle time
+* Password generator
 
 ###Extras
 * ~~Support KeePassHttp~~
