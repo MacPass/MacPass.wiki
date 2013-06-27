@@ -2,16 +2,27 @@ A rough overview, of what works (or at least I think does)
 
 ###Data handling
 
-* Open/Save Kdbx and Kdb Databases.
-* Undo/Redo on all supported Edit operations
+* Open/Save Kdbx and Kdb databases.
+* Database
+ * Edit name, description ~~(modification date)~~
+ * Default username (edit, ~~use~~)
+ * ~~Recycle Bin~~
+ * ~~History (display, edit)~~
+ * ~~Show/Hide fields (password, username, title, notes, url)~~
+* Undo/Redo on all supported edit operations
 * Groups
  * Add/Remove/Move
- * Edit Name
+ * Edit name
+ * ~~Edit icon~~
 * Entries
  * Add/Remove/Move
- * Edit Title, Username, Password, URL, Notes, ~~Attachments~~
+ * Edit title, username, password, URL, notes, ~~icon~~
+ * Custom fields (display, ~~edit, add, remove~~)
+ * Attachments (display, ~~export, add, remove~~)
+ * ~~Autotype (display, edit, use)~~
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url
+* ~~Support read-only mode on locked databases (via .lock file)~~
 
 ###UI
 
@@ -22,5 +33,4 @@ A rough overview, of what works (or at least I think does)
 * Password generator
 
 ###Extras
-* ~~Support KeePassHttp~~
-* ~~Autotype~~
+* ~~Support for KeePassHttp~~
