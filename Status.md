@@ -6,7 +6,7 @@ A rough overview, of what works (or at least I think does)
 * Database
  * Edit name, description ~~(modification date)~~
  * Default username (edit, ~~use~~)
- * ~~Recycle Bin~~
+ * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
  * ~~Show/Hide fields (password, username, title, notes, url)~~
 * Undo/Redo on all supported edit operations
