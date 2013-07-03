@@ -20,7 +20,7 @@ A rough overview, of what works (or at least I think does)
  * Custom fields (display, edit, add, remove)
  * Attachments (display, ~~export, add, remove~~)
  * ~~Autotype (display, edit, use)~~
- * ~~References Fields~~
+ * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url
 * ~~Support read-only mode on locked databases (via .lock file)~~
