@@ -24,6 +24,6 @@ The database can be locked after a certain amount of idle time and/or if the com
 
 ## Custom Fields
 
-Custom Fields aren't implemented yet, but the UI concept is working
+Custom Fields look a bit different now, but they work.
 
 ![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/CustomFields.png)
