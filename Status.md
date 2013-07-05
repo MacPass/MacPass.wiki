@@ -18,7 +18,7 @@ A rough overview, of what works (or at least I think does)
  * Add/Remove/Move
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove)
- * Attachments (display, ~~export, add, remove~~)
+ * Attachments (display, export, add, remove)
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
