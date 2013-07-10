@@ -8,7 +8,7 @@ A rough overview, of what works (or at least I think does)
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
- * Default username (~~edit~~, ~~use~~)
+ * ~~Default username~~
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
  * ~~Show/Hide fields (password, username, title, notes, url)~~
