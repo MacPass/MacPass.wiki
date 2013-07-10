@@ -3,13 +3,16 @@ A rough overview, of what works (or at least I think does)
 ###Data handling
 
 * Open/Save Kdbx and Kdb databases.
+ * Save and load unprotected databases (no password, no key file)
+ * Load database with only keyfile, key and password, only password.
+ * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
 * Database
- * Edit name, description ~~(modification date)~~
- * Default username (edit, ~~use~~)
+ * Edit name, description (update modification date, ~~update access data~~)
+ * Default username (~~edit~~, ~~use~~)
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
  * ~~Show/Hide fields (password, username, title, notes, url)~~
-* Undo/Redo on all supported edit operations
+* Undo/Redo on all supported group/entry edit operations
 * Groups
  * Add/Remove/Move
  * Edit name
@@ -27,7 +30,7 @@ A rough overview, of what works (or at least I think does)
 
 ###UI
 
-* Drag'n'Drop of groups and entries.
+* ~~Drag'n'Drop of groups and entries~~ (disable for now).
 * Double click to quick copy entry values (Username,Password,URL)
 * Lock Database
  * Manually, on sleep, after idle time
