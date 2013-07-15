@@ -1,1 +1,1 @@
-MacPass Wiki
+h1. MacPass Wiki
