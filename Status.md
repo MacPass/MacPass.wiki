@@ -11,7 +11,8 @@ A rough overview, of what works (or at least I think does)
  * ~~Default username~~
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
- * ~~Show/Hide fields (password, username, title, notes, url)~~
+ * ~~Protect fields (password, username, title, notes, url)~~
+ * ~~Template Group~~
 * Undo/Redo on all supported group/entry edit operations
 * Groups
  * Add/Remove/Move
@@ -19,8 +20,9 @@ A rough overview, of what works (or at least I think does)
  * ~~Edit icon~~
 * Entries
  * Add/Remove/Move
+ * ~~Add with template~~
  * Edit title, username, password, URL, notes, ~~icon~~
- * Custom fields (display, edit, add, remove)
+ * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
