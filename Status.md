@@ -3,11 +3,12 @@ A rough overview, of what works (or at least I think does)
 ###Data handling
 
 * Open/Save Kdbx and Kdb databases.
- * Save and load unprotected databases (no password, no key file)
+ * ~~Save and load unprotected databases (no password, no key file)~~ Removed!
  * Load database with only keyfile, key and password, only password.
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
+ * ~~Edit, display custom color~~
  * ~~Default username~~
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
@@ -18,8 +19,11 @@ A rough overview, of what works (or at least I think does)
  * Add/Remove/Move
  * Edit name
  * ~~Edit icon~~
+ * ~~Edit Notes~~
 * Entries
  * Add/Remove/Move
+ * ~~Edit, display custom foreground Color~~
+ * ~~Edit, display custom background color~~
  * ~~Add with template~~
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
@@ -37,6 +41,7 @@ A rough overview, of what works (or at least I think does)
 * Lock Database
  * Manually, on sleep, after idle time
 * Password generator
+* ~~Password quality estimation~~
 
 ###Extras
 * ~~Support for KeePassHttp~~
