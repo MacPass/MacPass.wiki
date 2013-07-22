@@ -22,8 +22,9 @@ A rough overview, of what works (or at least I think does)
  * ~~Edit Notes~~
 * Entries
  * Add/Remove/Move
- * ~~Edit, display custom foreground Color~~
- * ~~Edit, display custom background color~~
+ * ~~Tags (edit, add, remove)~~
+ * ~~Foreground color (display, edit)~~
+ * ~~Background color (display, edit~~
  * ~~Add with template~~
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
