@@ -6,8 +6,10 @@ A rough overview, of what works (or at least I think does)
  * ~~Save and load unprotected databases (no password, no key file)~~ Removed!
  * Load database with only keyfile, key and password, only password.
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
- * Export/~~Import~~ Keepass XML
- * ~~Save in any format (KDBX -> KDB, KDB -> KDBX)~~
+ * Export as Keepass XML
+ * ~~Import from Keepass XML~~
+ * ~~Save KDB as KDBX~~
+ * ~~Save KDBX as KDB (lossy!)~~
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
  * ~~Edit, display custom color~~
