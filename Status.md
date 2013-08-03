@@ -6,29 +6,35 @@ A rough overview, of what works (or at least I think does)
  * ~~Save and load unprotected databases (no password, no key file)~~ Removed!
  * Load database with only keyfile, key and password, only password.
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
+ * Export to Keepass XML
+ * Import from Keepass XML
+ * ~~Save in any format (KDBX -> KDB, KDB -> KDBX)~~
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
  * ~~Edit, display custom color~~
- * ~~Default username~~
+ * Default username
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
  * ~~Protect fields (password, username, title, notes, url)~~
- * ~~Template Group~~
+ * Template Group
 * Undo/Redo on all supported group/entry edit operations
 * Groups
  * Add/Remove/Move
  * Edit name
  * ~~Edit icon~~
- * ~~Edit Notes~~
+ * Edit Notes
+ * ~~Edit search parameters~~
+ * ~~Edit default Autotype parameter~~
 * Entries
  * Add/Remove/Move
  * ~~Tags (edit, add, remove)~~
  * ~~Foreground color (display, edit)~~
  * ~~Background color (display, edit~~
- * ~~Add with template~~
+ * Add with template
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
+ * Drag'n'Drop of attachments
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
@@ -39,10 +45,12 @@ A rough overview, of what works (or at least I think does)
 
 * ~~Drag'n'Drop of groups and entries~~ (disable for now).
 * Double click to quick copy entry values (Username,Password,URL)
+* Hide/Show entry columns
+* Copy custom fields via context menu
 * Lock Database
  * Manually, on sleep, after idle time
 * Password generator
-* ~~Password quality estimation~~
+* Password quality estimation (for random passwords only)
 
 ###Extras
 * ~~Support for KeePassHttp~~
