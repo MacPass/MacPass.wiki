@@ -17,7 +17,7 @@ A rough overview, of what works. The features noted here are tied to the master 
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
  * ~~Protect fields (password, username, title, notes, url)~~
- * Template Group
+ * Template Group (select, display)
 * Undo/Redo on all supported group/entry edit operations
 * Groups
  * Add/Remove/Move
@@ -28,6 +28,7 @@ A rough overview, of what works. The features noted here are tied to the master 
  * Edit default Autotype parameter
 * Entries
  * Add/Remove/Move
+  * ~~Add via Template~~
  * ~~Tags (edit, add, remove)~~
  * ~~Foreground color (display, edit)~~
  * ~~Background color (display, edit~~
