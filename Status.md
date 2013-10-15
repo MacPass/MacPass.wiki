@@ -1,4 +1,4 @@
-A rough overview, of what works (or at least I think does)
+A rough overview, of what works. The features noted here are tied to the master branch and do not necessarily reflect the features found in one of the binary releases!
 
 ###Data handling
 
@@ -8,11 +8,11 @@ A rough overview, of what works (or at least I think does)
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
  * Export as Keepass XML
  * ~~Import from Keepass XML~~
- * ~~Save KDB as KDBX~~
- * ~~Save KDBX as KDB (lossy!)~~
+ * Save KDB as KDBX
+ * Save KDBX as KDB
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
- * ~~Edit, display custom color~~
+ * Edit, display custom color
  * Default username
  * Recycle Bin (enable, disable, select, empty)
  * ~~History (display, edit)~~
@@ -24,8 +24,8 @@ A rough overview, of what works (or at least I think does)
  * Edit name
  * ~~Edit icon~~
  * Edit Notes
- * ~~Edit search parameters~~
- * ~~Edit default Autotype parameter~~
+ * Edit search parameters
+ * Edit default Autotype parameter
 * Entries
  * Add/Remove/Move
  * ~~Tags (edit, add, remove)~~
@@ -35,7 +35,7 @@ A rough overview, of what works (or at least I think does)
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
- * Drag'n'Drop of attachments
+ * Drag'n'Drop of attachments (drag in, ~~drag out~~)
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
@@ -44,7 +44,7 @@ A rough overview, of what works (or at least I think does)
 
 ###UI
 
-* ~~Drag'n'Drop of groups and entries~~ (disable for now).
+* Drag'n'Drop of groups and entries.
 * Double click to quick copy entry values (Username,Password,URL)
 * Hide/Show entry columns
 * Copy custom fields via context menu
