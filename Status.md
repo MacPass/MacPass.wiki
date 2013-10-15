@@ -40,7 +40,7 @@ A rough overview, of what works. The features noted here are tied to the master 
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
-* Search for Username/Title/Url
+* Search for Username/Title/Url/Password
 * ~~Support read-only mode on locked databases (via .lock file)~~
 
 ###UI
