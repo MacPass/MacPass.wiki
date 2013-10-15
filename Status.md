@@ -28,7 +28,7 @@ A rough overview, of what works. The features noted here are tied to the master 
  * Edit default Autotype parameter
 * Entries
  * Add/Remove/Move
-  * ~~Add via Template~~
+ * ~~Add via Template~~
  * ~~Tags (edit, add, remove)~~
  * ~~Foreground color (display, edit)~~
  * ~~Background color (display, edit~~
