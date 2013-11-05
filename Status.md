@@ -42,6 +42,7 @@ A rough overview, of what works. The features noted here are tied to the master 
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url/Password
 * ~~Support read-only mode on locked databases (via .lock file)~~
+* Sync support ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
 
 ###UI
 
