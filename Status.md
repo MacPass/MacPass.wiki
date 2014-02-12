@@ -44,9 +44,9 @@ Legend:
  * ~~Autotype (display, edit, use)~~
  * ~~Referenced Fields~~
 * Clear pasteboard on quit/after timeout
-* Search for Username/Title/Url/Password
+* Search for Username/Title/Url/Password/~~Notes~~
 * ~~Support read-only mode on locked databases (via .lock file)~~
-* Sync support ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
+* ~~Sync support~~ ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
 
 ###UI
 
