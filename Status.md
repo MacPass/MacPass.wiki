@@ -1,5 +1,9 @@
 A rough overview, of what works. **Note:** The features noted here are tied to the **master branch** and do not necessarily reflect the features found in the binary releases!
 
+Legend:
+* Feature works
+* ~~Feature is planned but doesn't work, or is broken~~
+
 ###Data handling
 
 * Open/Save Kdbx and Kdb databases.
