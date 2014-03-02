@@ -26,7 +26,7 @@
 |1023|(KPKErrorLegacyInvalidFieldType)|KDB Invalid field type|
 |1024|(KPKErrorLegacyInvalidFieldSize)|KDB Invalid field size|
 |1025|(KPKErrorLegacyHeaderHashCorrupted|Header missmatch|
-|1026|(KPKErrorLegacyCorruptTree|Tree sturcture is corrupted|
+|1026|(KPKErrorLegacyCorruptTree|Tree structure is corrupted|
 |1027|(KPKErrorAttributeKeyValidationFailed)|Validation of attribute key failed|
-|1028|(KPKErrorWindowTitleFormatValidationFailed|The Window title for autotype is not supported|
+|1028|(KPKErrorWindowTitleFormatValidationFailed|The window title for autotype is not supported|
 |1029|(KPKErrorAutotypeSequenceValidationFailed)|The autotype sequence wasn't valid|
