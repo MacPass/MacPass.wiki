@@ -32,11 +32,10 @@ Legend:
  * Edit default Autotype parameter
 * Entries
  * Add/Remove/Move
- * ~~Add via Template~~
- * ~~Tags (edit, add, remove)~~
+ * Add via Template
+ * Tags (edit, add, remove)
  * ~~Foreground color (display, edit)~~
  * ~~Background color (display, edit~~
- * Add with template
  * Edit title, username, password, URL, notes, ~~icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
