@@ -4,6 +4,7 @@ The View is divided in three columns. The group outline, the entry list and an i
 
 ![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/MacPass.png)
 ![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/NoInspector.png)
+![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/DatePicker.png)
 
 ## Password Generator
 
@@ -21,7 +22,9 @@ Settings for the database locking and clipboard clearing.
 
 Edit name and description of the database or Edit the master password and key file in these settings.
 
+![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/DatabaseSettings.png)
 ![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/SetPassword.png)
+
 
 ## Locked Database
 
@@ -34,6 +37,7 @@ The database can be locked after a certain amount of idle time and/or if the com
 Custom Fields. Add, remove, edit.
 
 ![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/CustomFields.png)
+![image](https://raw.github.com/mstarke/MacPass/master/Assets/Screenshots/CopyCustomFields.png)
 
 ## Attachments
 
