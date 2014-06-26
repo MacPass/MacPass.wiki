@@ -26,7 +26,7 @@ Legend:
 * Groups
  * Add/Remove/Move
  * Edit name
- * ~~Edit icon~~
+ * Edit icon
  * Edit Notes
  * Edit search parameters
  * Edit default Autotype parameter
@@ -36,14 +36,14 @@ Legend:
  * Tags (edit, add, remove)
  * ~~Foreground color (display, edit)~~
  * ~~Background color (display, edit~~
- * Edit title, username, password, URL, notes, ~~icon~~
+ * Edit title, username, password, URL, notes, icon, ~~custom icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
  * Drag'n'Drop of attachments (drag in, ~~drag out~~)
- * ~~Autotype (display, edit, use)~~
- * ~~Referenced Fields~~
+ * Autotype (display, edit, ~~use~~)
+ * Referenced Fields (evaluate on view, ~~evaluate on copy, wizard~~)
 * Clear pasteboard on quit/after timeout
-* Search for Username/Title/Url/Password/~~Notes~~
+* Search for Username/Title/Url/Password/Notes/Custom Fields
 * ~~Support read-only mode on locked databases (via .lock file)~~
 * ~~Sync support~~ ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
 
