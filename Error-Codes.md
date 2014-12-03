@@ -3,7 +3,7 @@
 |1000|````KPKErrorNoData````|No data to read|
 |1001|````KPKErrorUnknownFileFormat````|The file format is unknown|
 |1002|````KPKErrorHeaderCorrupted````|The header is corrupted|
-|1003|````KPKErrorWriteFailed````|Could write the file|
+|1003|````KPKErrorWriteFailed````|Couldn't write the file|
 |1004|````KPKErrorDecryptionFaild````|Failed to decrypt the data stream|
 |1005|````KPKErrorEncryptionFaild````|Faled to encrypt the data stream|
 |1006|````KPKErrorDatabaseParsingFailed````|The XML-database couldn be parsed|
