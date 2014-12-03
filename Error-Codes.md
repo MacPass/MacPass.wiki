@@ -6,7 +6,7 @@
 |1003|````KPKErrorWriteFailed````|Couldn't write the file|
 |1004|````KPKErrorDecryptionFaild````|Failed to decrypt the data stream|
 |1005|````KPKErrorEncryptionFaild````|Faled to encrypt the data stream|
-|1006|````KPKErrorDatabaseParsingFailed````|The XML-database couldn be parsed|
+|1006|````KPKErrorDatabaseParsingFailed````|The XML-database couldn't be parsed|
 |1007|````KPKErrorXMLKeyUnsupportedVersion````|The XML-keyfile is an usupported version|
 |1008|````KPKErrorXMLKeyKeyElementMissing````|The XML-keyfile has no key element|
 |1009|````KPKErrorXMLKeyDataElementMissing````|The XML-keyfile has no data element|
