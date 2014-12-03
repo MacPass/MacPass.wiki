@@ -40,7 +40,8 @@ Legend:
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
  * Drag'n'Drop of attachments (drag in, ~~drag out~~)
- * Autotype (display, edit, ~~use~~)
+ * Autotype (display, edit, use)
+ * Autotype Window Associations (display, ~~edit, use~~)
  * Referenced Fields (evaluate on view, ~~evaluate on copy, wizard~~)
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url/Password/Notes/Custom Fields
