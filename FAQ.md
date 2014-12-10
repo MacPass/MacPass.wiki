@@ -1,6 +1,6 @@
 **Why does MacPass always force me to change my master password?**
 
-The Keepass container has two settings to recommend and/or to force a password change after a certain amount of days. This can be set to 0 to force a change every time you open the database. Due to a bug in MacPass 0.4.x the defaults for a newly created database where set to 0. MacPass 0.4 never honoured those two settings, so only if you opened the file on e.g. Keepass you would see a prompt. Since version 0.5 MacPass will display a warning that reminds (or forces) you to change the password. To fix this issue got to File > Database Settings… and select the Advanced tab. On the bottom there are two check boxes. Uncheck them and save the database.
+The Keepass container has two settings to recommend and/or to force a password change after a certain amount of days. This can be set to 0 to force a change every time you open the database. Due to a bug in MacPass 0.4.x the defaults for a newly created database where set to 0. MacPass 0.4 never honoured those two settings, so only if you opened the file on e.g. Keepass you would see a prompt. Since version 0.5 MacPass will display a warning that reminds (or forces) you to change the password. To fix this issue got to `File > Database Settings…` and select the `Advanced` tab. On the bottom there are two check boxes. Uncheck them and save the database.
 
 **Where do I find the database created by MacPass?**
 
