@@ -28,3 +28,4 @@ Clicking this button stores the currently selected password generation rules as 
 
 ### Use default only for selected entry
 If this is checked, the password generation rules are stored as default only for this entry. This is useful for special policies or services, that require a frequent regeneration of passwords. Once an entry based default has been stored, it can be reset to the global default rules by holding the ⌥ key - this turns the **Set Defaults** button into a **Reset** button.
+This checkbox is only visible, if you've opened the password generator for an entry. It's missing in the stand alone password generator window. 
