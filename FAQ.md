@@ -1,4 +1,4 @@
-**Does MacPass support \<InsertFeatureHere\>**
+**Does MacPass support \<InsertFeatureHere\>**?
 
 It might. Take a look at the [[Status]] page. If you do not find what you've been looking for, report a feature request issue. It might actually get implemented. Someday. By someone :).
 
