@@ -10,3 +10,6 @@ By default, enabling KeePassHTTP on MacPass also enables remote connections (Enc
 When your extension makes a connection with your database, MacPass will display a confirmation dialog on screen.  
 ![Confirmation Dialog](http://i.imgur.com/muAM6jh.png)  
 Hit "yes" to allow the connection between your extension and MacPass.
+
+### Security
+According to the [original plugin](https://github.com/pfn/keepasshttp/), KeePassHTTP transmissions are given 256-bit AES encryption, but the initial certificate exchange is done via an unencrypted connection. MacPass's authentication is done once, at the initial connection, by way of the aforementioned confirmation prompt.
