@@ -14,7 +14,7 @@ The details about what's working and what's not in MacPass can be found at the [
 
 ## Advanced use
 * ~~Autotype~~
-* ~~KeepassHTTP~~
+* [[KeepassHTTP]] (in Development)
 
 ## Troubleshooting
 * [[Error Codes]]
