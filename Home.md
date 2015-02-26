@@ -6,7 +6,7 @@ The details about what's working and what's not in MacPass can be found at the [
 > * ~~Not written yet~~
 
 ## Installation & Setup
-* ~~Installation~~
+* [[Installation]]
 * ~~Database import~~
 
 ## Basic use
