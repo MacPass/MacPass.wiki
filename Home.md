@@ -7,9 +7,9 @@ The details about what's working and what's not in MacPass can be found at the [
 
 ## Installation & Setup
 * [[Installation]]
-* ~~Database import~~
 
 ## Basic use
+* ~~[[Using a KeePass Database]]~~
 * [[Password generation]]
 
 ## Advanced use
@@ -19,3 +19,6 @@ The details about what's working and what's not in MacPass can be found at the [
 ## Troubleshooting
 * [[Error Codes]]
 * [[FAQ]]
+
+## Development
+* [[Status]]
