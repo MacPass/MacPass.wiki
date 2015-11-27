@@ -16,7 +16,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * ~~Autotype~~
 
 ## Plugins
-* [[MacPassHTTP]] (in Development)
+* [[KeePassHTTP]] (in Development)
 
 ## Troubleshooting
 * [[Error Codes]]
