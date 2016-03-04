@@ -59,5 +59,6 @@ Legend:
 * Password generator
 * Password quality estimation (for random passwords only)
 
-###Extras
-* ~~Support for KeePassHttp~~
+###Extensions
+* Plugin-System
+ * [MacPassHTTP](https://github.com/MacPass/MacPassHTTP) (KeepassHTTP Port)
