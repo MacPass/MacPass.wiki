@@ -8,7 +8,7 @@ The Keepass container has two settings to recommend and/or to force a password c
 
 ![Password Alert](https://raw.githubusercontent.com/mstarke/MacPass/master/Assets/Screenshots/PasswordExpiredAlert.png)
 
-To fix this issue got to `File > Database Settings…` and select the `Advanced` tab. On the bottom there are two check boxes. Uncheck them and save the database.
+To fix this issue go to `File > Database Settings…` and select the `Advanced` tab. On the bottom there are two check boxes. Uncheck them and save the database.
 
 ![Password expiration settings](https://raw.githubusercontent.com/mstarke/MacPass/master/Assets/Screenshots/SettingsForExpiredPasswords.png)
 
