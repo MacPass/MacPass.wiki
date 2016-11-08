@@ -7,19 +7,24 @@ Legend:
 ###Data handling
 
 * Open/Save Kdbx and Kdb databases.
- * ~~Save and load unprotected databases (no password, no key file)~~ Removed!
  * Load database with only keyfile, key and password, only password.
  * Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
  * Export as Keepass XML
  * ~~Import from Keepass XML~~
  * Save KDB as KDBX
  * Save KDBX as KDB
+ * Load/Save KDBX 4
+* Encryption
+ * AES
+ * ~~Salas20~~
+ * ChaCha20
+ * TwoFish
 * Database
  * Edit name, description (update modification date, ~~update access data~~)
- * Edit, display custom color
+ * ~~Edit, display custom color~~
  * Default username
  * Recycle Bin (enable, disable, select, empty)
- * ~~History (display, edit)~~
+ * History (~~display, edit~~, create)
  * ~~Protect fields (password, username, title, notes, url)~~
  * Template Group (select, display)
 * Undo/Redo on all supported group/entry edit operations
@@ -27,7 +32,7 @@ Legend:
  * Add/Remove/Move
  * Edit name
  * Edit icon
- * Edit Notes
+ * Edit notes
  * Edit search parameters
  * Edit default Autotype parameter
 * Entries
@@ -35,14 +40,14 @@ Legend:
  * Add via Template
  * Tags (edit, add, remove)
  * ~~Foreground color (display, edit)~~
- * ~~Background color (display, edit~~
+ * ~~Background color (display, edit)~~
  * Edit title, username, password, URL, notes, icon, ~~custom icon~~
  * Custom fields (display, edit, add, remove, ~~protect~~)
  * Attachments (display, export, add, remove)
  * Drag'n'Drop of attachments (drag in, ~~drag out~~)
  * Autotype (display, edit, use)
- * Autotype Window Associations (display, ~~edit, use~~)
- * Referenced Fields (evaluate on view, ~~evaluate on copy, wizard~~)
+ * Autotype Window Associations (display, edit, use)
+ * Referenced Fields (evaluate on view, evaluate on copy, ~~wizard~~)
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url/Password/Notes/Custom Fields
 * ~~Support read-only mode on locked databases (via .lock file)~~
@@ -58,6 +63,7 @@ Legend:
  * Manually, on sleep, after idle time
 * Password generator
 * Password quality estimation (for random passwords only)
+* Global Autotype via Hotkey
 
 ###Extensions
 * Plugin-System
