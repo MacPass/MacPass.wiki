@@ -15,7 +15,7 @@ Safari will get the focus again and if everything is set to defaults MacPass wil
 #Global Autotype
 To make Autotype even better, there is Global Autotype. It works the same way as Autotype described above but eliminates the process of having to select the right entry manually. Global auto type is invoked via a shortcut from any application. MacPass then tries to find an entry based on the Window Title of the Application that was front most when the shortcut for auto type was invoked. If MacPass finds a single entry, it will then perform an Autotype a described above. If multiple entries are found, MacPass will present a window to choose which entry to use or it will just fail with no match.
 
-## Maching
+## Matching
 
 The matching can be customised in the Preferences.
 Since MacPass needs to find an entry to use, it searches for entries matching the following criteria.
