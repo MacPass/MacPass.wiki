@@ -8,7 +8,7 @@ Autotype simulates key strokes to enter data into applications. It simulates key
 1. Open a website in safari
 2. click at the user login input form
 3. switch to MacPass ans select the corresponding entry
-4. ```Perform Autotype``
+4. ```Perform Autotype```
 
 Safari will get the focus again and if everything is set to defaults MacPass will type the username in the input field then a Tab will get pressed so the focus switches to the password input, MacPass will then type the password and after that an Enter is sent. With this sequence, most web forms will get submitted correctly. 
 
