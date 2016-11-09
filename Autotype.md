@@ -60,4 +60,4 @@ Entry C does not match
 - Mac dose not contain Pass.com (Title mismatch)
 - Pass.com does not contain http://www.mac.com (URL mismatch)
 
-MacPass should now fill the form automatically with the data of Entry A
+MacPass should now fill the form automatically with the data of Entry B
