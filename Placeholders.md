@@ -1,32 +1,27 @@
 # Placeholders
+KeePass allows the use of special commands as [placeholders](http://keepass.info/help/base/placeholders.html). There is a huge number of placeholders available but not all of them are supported by MacPass.
 
-KeePass allows the use of special commands as http://keepass.info/help/base/placeholders.html[placeholders]. There is a huge number of placeholders available but not all of them are supported by MacPass.
-
-The most obvious place, where placeholders are used it the [[Autotype]] sequence `{USERNAME}{TAB}{PASSWORD}{ENTER}`
+The most obvious place, where placeholders are used it the [[Autotype]] sequence `{USERNAME}{TAB}{PASSWORD}{ENTER}`.
 In this case `{TAB}` and `{ENTER}` are [[Autotype Commands]] and `{USERNAME}` and `{PASSWORD}` are entry field placeholders.
 
 Placeholder will always get replaced before the value is used. Before you copy them to the clipboard or use the Autotype feature. Even recursive use is possible. For example, you can use `{USERNAME}` in the title field and `User@{URL}` in the username field and `www.url.com` for the url field. This will result in the title: `User@www.url.com`.
 
+Placeholders allow only to use values of the current entry. If you want to reference values of other entries you have to use [[Field References]]
+
 ## Supported Placeholders
-
 ### Field references
-
 `{TITLE} {USERNAME} {URL} {PASSWORD} {NOTES} {S:Name}`
 `{S:Name}` is special, as it allows to use Custom fields. Name is the name of the filed. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
 
-### Group references
-
-----
+### Group Placeholder
+````
 {GROUP}		Name of the entry's parent group
 {GROUP_PATH}	Full group path of the entry
 {GROUP_NOTES}	Notes of the entry's parent group
-----
+````
 
-
-
-### Url references
-
-----
+### Url Placeholder
+````
 {URL:RMVSCM}	Entry URL without scheme name.
 {URL:SCM}	Scheme name of the entry URL.
 {URL:HOST}	Host component of the entry URL.
@@ -36,4 +31,4 @@ Placeholder will always get replaced before the value is used. Before you copy t
 {URL:USERINFO}	User information of the entry URL.
 {URL:USERNAME}	User name of the entry URL.
 {URL:PASSWORD}	Password of the entry URL.
-----
+````
