@@ -61,4 +61,4 @@ The keyboard for Macs has not real equivalent for the Windows key. MacPass just 
 {CLEARFIELD}	Clears the contents of the edit control that currently has the focus (only single-line edit controls).
 ````
 
-`{DELAY=X}`and `{DELAY X}` are currently both interpreted ad `{DELAY X}`
+`{DELAY=X}`and `{DELAY X}` are currently both interpreted as `{DELAY X}`
