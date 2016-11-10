@@ -20,24 +20,24 @@ This sequence contains [[Autotype Commands]] and [[Placeholders]].
 
 Safari will get the focus and for the default Autotype sequence ```{USERNAME}{TAB}{PASSWORD}{ENTER}```, MacPass will type the username in the input field then tab will get sent to switch to the password input, MacPass then will send key strokes to type the password and after that an Enter stroke is sent. With this sequence, most web forms will get submitted correctly.
 
-#Global Autotype
+# Global Autotype
 To make Autotype even better, there is Global Autotype. It works the same way as Autotype described above but eliminates the process of having to select the right entry manually. Global auto type is invoked via a shortcut from any application. MacPass then tries to find an entry based on the Window Title of the Application that was front most when the shortcut for auto type was invoked. If MacPass finds a single entry, it will then perform an Autotype a described above. If multiple entries are found, MacPass will present a window to choose which entry to use or it will just fail with no match.
 
 ## Matching
 
 The matching can be customised in the Preferences.
-Since MacPass needs to find an entry to use, it searches for entries matching the following criteria.
+Since MacPass needs to find an entry to use, it searches for entries matching the following criteria:
 
-If a window associations matches, then the entry is selected.
-A window association matches, if the window title is exactly the same or the window title matches the regular expression of the association.
+- If a window associations matches, then the entry is selected.
+A window association matches if the window title is exactly the same or if the window title matches the regular expression of the association.
 
-If no window association matches and title match is enabled, an entry matches, if it's title is included in the window title or the window title is included in the entrie's title
+- If no window association matches and title match is enabled, an entry matches if its title is included in the window title or if the window title is included in the entry's title
 
-If no title match was found and URL matching is enabled, a match is found if the window title contains the URL of the entry
+- If no title match was found and URL matching is enabled, a match is found if the window title contains the URL of the entry.
 
-If not URL match was found and host matching is enabled, a match is found if the window title contains the host of the entry URL.
+- If no URL match was found and host matching is enabled, a match is found if the window title contains the host of the entry URL.
 
-If no host match was found and tag matching is enabled, an entry matches if any of it's tags is contained in the window title.
+- If no host match was found and tag matching is enabled, an entry matches if any of its tags is contained in the window title.
 
 ## Example in Safari
 
@@ -57,7 +57,7 @@ Entry C Title: Mac, URL: http://www.mac.com
 
 Entry A does not match
 - Pass.com does not contain MacPass (Title mismatch)
-- MacPass does not contain Pass.com. (Title mismatch)
+- MacPass does not contain Pass.com (Title mismatch)
 - www.macpass.com does not contain Pass.com (URL mismatch)
 
 Entry B does match
@@ -65,7 +65,7 @@ Entry B does match
 
 Entry C does not match
 - Pass.com does not contain Mac (Title mismatch)
-- Mac dose not contain Pass.com (Title mismatch)
+- Mac does not contain Pass.com (Title mismatch)
 - Pass.com does not contain http://www.mac.com (URL mismatch)
 
 MacPass should now fill the form automatically with the data of Entry B
