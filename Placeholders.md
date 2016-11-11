@@ -11,7 +11,7 @@ Placeholders allow only to use values of the current entry. If you want to refer
 ## Supported Placeholders
 ### Field references
 `{TITLE} {USERNAME} {URL} {PASSWORD} {NOTES} {S:Name}`
-`{S:Name}` is special, as it allows to use Custom fields. Name is the name of the filed. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
+`{S:Name}` is special, as it allows to use Custom fields. Name is the name of the field. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
 
 ### Group Placeholder
 ````
