@@ -2,7 +2,7 @@ A rough overview, of what works. **Note:** The features noted here are tied to t
 
 Legend:
 * Feature works
-* ~~Feature is planned but doesn't work, or is broken~~
+* ~~Feature is planned but not yet implemented, or is broken~~
 
 ###Data handling
 
