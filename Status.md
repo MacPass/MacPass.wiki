@@ -24,7 +24,7 @@ Legend:
  * ~~Edit, display custom color~~
  * Default username
  * Recycle Bin (enable, disable, select, empty)
- * History (~~display, edit~~, create)
+ * History (display, edit, restore, create)
  * ~~Protect fields (password, username, title, notes, url)~~
  * Template Group (select, display)
 * Undo/Redo on all supported group/entry edit operations
@@ -51,7 +51,7 @@ Legend:
 * Clear pasteboard on quit/after timeout
 * Search for Username/Title/Url/Password/Notes/Custom Fields
 * ~~Support read-only mode on locked databases (via .lock file)~~
-* ~~Sync support~~ ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
+* Sync support (Unfinished) ([Feature 83](https://github.com/mstarke/MacPass/issues/83))
 
 ###UI
 
