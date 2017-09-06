@@ -26,3 +26,4 @@ The details about what's working and what's not in MacPass can be found at the [
 
 ## Development
 * [[Status]]
+* [[Version History]]
