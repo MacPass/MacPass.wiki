@@ -21,7 +21,7 @@ The Text part is the search string, i.e. this text must occur in the specified f
 
 If multiple entries match the specified search criterion, the first entry will be used. To avoid ambiguity, entries can be identified by their UUIDs, which are unique.
 
-##Example
+## Example
 `{REF:P@I:46C9B1FFBD4ABC4BBB260C6190BAD20C}` would insert the password of the entry with the UUID `46C9B1FFBD4ABC4BBB260C6190BAD20C`.
 
 
