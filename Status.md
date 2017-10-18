@@ -6,7 +6,6 @@ Legend:
 - ❌ Feature is planned but not yet implemented, or is broken
 
 ### Data handling
-
 * Open/Save Kdbx and Kdb databases.
   * ✅ Load database with only keyfile, key and password, only password.
   * ✅ Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
@@ -62,7 +61,6 @@ Legend:
 * ✅ Merge/Synchronise Databases
 
 ### UI
-
 * ✅ Drag'n'Drop of single groups and single entries.
 * ✅ Double click to quick copy entry values (Username,Password,URL)
 * ✅ Hide/Show entry columns
