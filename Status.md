@@ -1,4 +1,4 @@
-A rough overview, of what works. **Note:** The features noted here are tied to the **master branch** and do not necessarily reflect the features found in the binary releases!
+A rough overview, of what works. **Note:** The features noted here are tied to the **continuous release**!
 
 Legend:
 * Feature works
