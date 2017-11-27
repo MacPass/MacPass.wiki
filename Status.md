@@ -1,5 +1,4 @@
-A rough overview, of what works.  
-**Note:** The features noted here are tied to the **continuous release**!
+The following features work in the current release (0.7.x)
 
 Legend:
 - ✅ Feature works
