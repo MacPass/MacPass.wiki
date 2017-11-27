@@ -4,6 +4,7 @@ A rough overview, of what works.
 Legend:
 - ✅ Feature works
 - ❌ Feature is planned but not yet implemented, or is broken
+- ⚠️ Feature was dropped
 
 ### Data handling
 * Open/Save Kdbx and Kdb databases.
@@ -21,12 +22,13 @@ Legend:
   * ✅ TwoFish
 * Database
   * ✅ Edit name, description
-  * ❌ Edit, display custom color
+  * ✅ Edit custom color
+  * ❌ Display custom color
   * ✅ Default username
   * ✅ Recycle Bin (enable, disable, select, empty)
   * ✅ History (display, edit, restore, create)
-  * ❌ Protect fields (password, username, title, notes, url)
   * ✅ Template Group (select, display)
+  * ⚠️ Protection settings for default values. Keepass dropped this feature so MacPass did too
 * ✅ Undo/Redo on all supported group/entry edit operations
 * Groups
   * ✅ Add/Remove/Move
@@ -39,14 +41,15 @@ Legend:
   * ✅ Add/Remove/Move
   * ✅ Add via Template
   * ✅ Tags (edit, add, remove)
-  * ❌ Foreground color (display, edit)
-  * ❌ Background color (display, edit)
+  * ❌ Display and edit foreground color
+  * ✅ Display background color
+  * ❌ Edit background color
   * ✅ Edit title, username, password, URL, notes, icon
     * ✅ Display, edit custom icon
     * ✅ Dowload Fav-Icons
     * ✅ Drag in-custom Icons
   * ✅ Edit, Add, Remove custom fields
-  * ❌ Edit protection of custom fields
+  * ✅  Edit protection of custom fields
   * ✅ Attachments (display, export, add, remove)
   * ✅ Drag'n'Drop of attachments
     * ✅ drag in
