@@ -14,9 +14,12 @@ MacPass supports the following set of references `{TITLE} {USERNAME} {URL} {PASS
 
 ### Group Placeholder
 ````
-{GROUP}		Name of the entry's parent group
-{GROUP_PATH}	Full group path of the entry
-{GROUP_NOTES}	Notes of the entry's parent group
+{GROUP}			Name of the entry's parent group
+{GROUP_PATH}		Full group path of the entry
+{GROUP_NOTES}		Notes of the entry's parent group
+{GROUP_SEL}		Name of the currently selected group
+{GROUP_SEL_PATH}	Full path of the currently selected group
+{GROUP_SEL_NOTES}	Notes of the currently selected group
 ````
 
 ### Url Placeholder
@@ -30,4 +33,23 @@ MacPass supports the following set of references `{TITLE} {USERNAME} {URL} {PASS
 {URL:USERINFO}	User information of the entry URL.
 {URL:USERNAME}	User name of the entry URL.
 {URL:PASSWORD}	Password of the entry URL.
+````
+
+### Environment Placeholder
+````
+{ENV_DIRSEP}		Platform directory separator /. Note this is not : used in class Mac OS
+{ENV_PROGRAMFILES_X86	Maps to /Applications
+````
+
+### Database Placeholder
+`````
+{DB_PATH}	Path to the database file
+{DB_DIR}	Folder the database is located in
+{DB_NAME}	Name of the Database
+{DB_EXT}	Extension of the database file (.kdbx or .kdb most of the time)
+`````
+
+## Supported Placeholders (Planned)
+````
+{PICKCHARS}, {PICKFIELD}, {HMACOTP}
 ````
