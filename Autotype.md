@@ -1,7 +1,7 @@
 Autotype and Global Autotype are two important features of KeePass and MacPass.
 
 # Autotype
-Autotype simulates key strokes to enter enter text into applications. This concept makes it possible to enter user credentials in web forms, type passwords into terminals or enter text into an input of virtually any application. For example, you can use Autotype to enter your username and password in the App Store app but also on www.icloud.com. Autotype is invoked by clicking ```Perform Autotype``` in the context menu for an entry. MacPass then will activate the last application and send the keystroke sequence defined by the Autotype sequence for the selected entry.
+Autotype simulates key strokes to enter text into applications. This concept makes it possible to enter user credentials in web forms, type passwords into terminals or enter text into an input of virtually any application. For example, you can use Autotype to enter your username and password in the App Store app but also on www.icloud.com. Autotype is invoked by clicking ```Perform Autotype``` in the context menu for an entry. MacPass then will activate the last application and send the keystroke sequence defined by the Autotype sequence for the selected entry.
 
 By default, no group nor entry has a an Autotype sequence, instead it just inherits it's sequence from it's parent. An entry from it's group, a group from it's parent group and the root group derives it's default sequence from the application. If you need a custom sequence, you can add one to any entry or group. That way you can change the sequence for all entries inside a group or just a single entry.
 
