@@ -39,6 +39,13 @@ A window association matches if the window title is exactly the same or if the w
 
 - If no host match was found and tag matching is enabled, an entry matches if any of its tags is contained in the window title.
 
+## Improve matching with a browser plugin
+
+Website's title can change and matching can be unreliable. The solution is to use a pluging that add the current host name to the windows title bar.
+
+Firefox: https://addons.mozilla.org/en-US/firefox/addon/url-in-title/
+Chrome: https://chrome.google.com/webstore/detail/url-in-title/
+
 ## Example in Safari
 
 **Database with two entries**
@@ -69,3 +76,5 @@ Entry C does not match
 - Pass.com does not contain http://www.mac.com (URL mismatch)
 
 MacPass should now fill the form automatically with the data of Entry B
+
+
