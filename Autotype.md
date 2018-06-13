@@ -41,10 +41,10 @@ A window association matches if the window title is exactly the same or if the w
 
 ## Improve matching with a browser plugin
 
-Website's title can change and matching can be unreliable. The solution is to use a pluging that add the current host name to the windows title bar.
+Website's title can change and matching can be unreliable. The solution is to use a plugin that add the current host name to the windows title bar.
 
-Firefox: https://addons.mozilla.org/en-US/firefox/addon/url-in-title/
-Chrome: https://chrome.google.com/webstore/detail/url-in-title/
+* Firefox: https://addons.mozilla.org/en-US/firefox/addon/url-in-title/
+* Chrome: https://chrome.google.com/webstore/detail/url-in-title/
 
 ## Example in Safari
 
