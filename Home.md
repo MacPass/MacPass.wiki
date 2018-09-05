@@ -13,7 +13,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[Password generation]]
 
 ## Advanced use
-* (Global)[[Autotype]]
+* Global-[[Autotype]]
 * [[Placeholders]]
 * [[Field References]]
 
