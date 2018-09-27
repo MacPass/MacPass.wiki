@@ -30,3 +30,11 @@
 |1027|````KPKErrorAttributeKeyValidationFailed````|Validation of attribute key failed|
 |1028|````KPKErrorWindowTitleFormatValidationFailed````|The window title for autotype is not supported|
 |1029|````KPKErrorAutotypeSequenceValidationFailed````|The autotype sequence wasn't valid|
+
+---
+
+## "The password and/or the keyfile is wrong (1017)"
+
+<img width="394" alt="33181643-a1f8e718-d079-11e7-964a-e64e79f728da" src="https://user-images.githubusercontent.com/342417/46176056-31f08f80-c302-11e8-9a38-0c1a893941b5.png">
+
+This error can be caused when you try to use a keypass _database_ as a _keyfile_. The keyfile **is not** the database, it's a file used as a key to unlock a database. Click the "X" button to remove the reference to the keyfile, and then click "Unlock".
