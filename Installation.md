@@ -2,7 +2,7 @@ To install, download or compile the app and put it in your applications folder.
 
 ### Downloading MacPass
 Releases of MacPass can be found on [the Github Repository's *Releases* page](https://github.com/mstarke/MacPass/releases). 
-Alternately, you can build a bleeding-edge copy yourself by checking out the repository on github and using [XCode](https://developer.apple.com/xcode/). Follow the instructions in the README to install.
+Alternately, you can build a bleeding-edge copy yourself by checking out the repository on github and using [Xcode](https://developer.apple.com/xcode/). Follow the instructions in the README to install.
 
 # First-time Setup
 The first time you open the app, you will see a welcome screen asking you to either create a KeePass database or open an existing one. Creating a new database will immediately kick you into the new database, while loading an existing one will bring you to a file picker where you can select the appropriate KeePass file. At the next screen, you will have the opportunity to enter your password and/or choose your keyfile.  
