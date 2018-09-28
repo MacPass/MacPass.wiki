@@ -6,16 +6,15 @@ For using values of other fields inside a single entry KeePass offers  [[Placeho
 ````
 The `WantedField` and `SearchIn` parts need to be replaced by 1-letter codes identifying the field:
 
-```
-Code	Field
-T		Title
-U		User name
-P		Password
-A		URL
-N		Notes
-I		UUID
-O		Other custom strings
-```
+|Code|Field|
+|----|-----|
+| ```T``` | Title |
+| ```U``` | User name |
+| ```P``` | Password |
+| ```A``` | URL |
+| ```N``` | Notes |
+| ```I``` | UUID |
+| ```O``` | Other custom strings |
 
 The Text part is the search string, i.e. this text must occur in the specified field of an entry to match.
 
