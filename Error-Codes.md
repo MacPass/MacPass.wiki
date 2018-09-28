@@ -41,8 +41,6 @@
 |1038|```KPKErrorWindowTitleFormatValidationFailed``` | The Window title for autotype is not supported |
 |1039|```KPKErrorNoKeyData```                         | The key file does not contain any data |
 
-
----
 ## "The password and/or the keyfile is wrong (1017)"
 
 <img width="513" alt="Password lock screen where the database is selected as the key file" src="https://user-images.githubusercontent.com/58428/46199682-ee9d1d80-c30f-11e8-8824-6ee86f0a14cb.png">
