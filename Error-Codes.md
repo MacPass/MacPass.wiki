@@ -40,3 +40,11 @@
 |1037|```KPKErrorAttributeKeyValidationFailed```      | Validation of attribute key failed |
 |1038|```KPKErrorWindowTitleFormatValidationFailed``` | The Window title for autotype is not supported |
 |1039|```KPKErrorNoKeyData```                         | The key file does not contain any data |
+
+
+---
+## "The password and/or the keyfile is wrong (1017)"
+
+<img width="513" alt="Password lock screen where the database is selected as the key file" src="https://user-images.githubusercontent.com/58428/46199682-ee9d1d80-c30f-11e8-8824-6ee86f0a14cb.png">
+
+This error can be caused when you try to use a keypass _database_ as a _keyfile_. The keyfile **is not** the database, it's a file used as a key to unlock a database. Click the "X" button to remove the reference to the keyfile, and then click "Unlock".
