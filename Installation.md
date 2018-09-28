@@ -15,7 +15,7 @@ Click the "Create new Database" and you will be presented with a blank KeePass d
 The database is not saved yet. You must save the database to complete the creation process.
 
 ### First Save
-The first time saving your database, you will get a prompt to create a keyfile and/or password. If you wish to use a password, enter it in the top fields and confirm. **REMEMBER THIS PASSWORD!** If you forget the master password to your database, all of the information will be lost for good!  
+The first time saving your database, you will get a prompt to create a keyfile and/or password. If you wish to use a password, enter it in the top fields and confirm. **Remember this password!** If you forget the master password to your database, all of the information will be lost for good!  
 Similarly, to create a keyfile, click the "Generate Keyfile" button and save your keyfile somewhere on your computer. Don't lose this file if you decide to use a keyfile! Without it, the database cannot be opened.
 ![Picture of "No Password or Keyfile selected!" dialog box](http://i.imgur.com/PXLLt6A.png)
 
