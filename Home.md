@@ -2,14 +2,11 @@ The details about what's working and what's not in MacPass can be found at the [
 
 # Documentation
 
-> Legend:
-> * ~~Not written yet~~
-
 ## Installation & Setup
 * [[Installation]]
 
 ## Basic use
-* ~~[[Using a KeePass Database]]~~
+* TODO: [[Using a KeePass Database]]
 * [[Password generation]]
 
 ## Advanced use
