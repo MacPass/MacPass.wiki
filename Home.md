@@ -12,7 +12,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * Global-[[Autotype]]
 * [[Placeholders]]
 * [[Field References]]
-* [[Merge/Synchronisation]]
+* [[Merge and Synchronisation]]
 
 ## Plugins
 * [[MacPassHTTP]]
