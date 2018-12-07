@@ -51,7 +51,20 @@ Entry field placeholders allow for using the content of another field. MacPass s
 {DB_EXT}	Extension of the database file (.kdbx or .kdb most of the time)
 `````
 
-## Supported Placeholders (Planned)
+### Character Picker
+
+Some login systems require the user to select certain characters in a longer passphrase to generate custom passwords for each logins. Those systems are highly insecure as they will store a cleartext of the password to allow this setup. It's highly suggested you keep away from those system. However, if you need to use them and are aware of the risks, the `{PICKCHARS}` placeholder supports this feature. The placeholder allows for custom options to be able to fill login forms with drop-down boxes.
+
+
+### Field Picker
+
+If you need to insert another field but want the user to specify which one to use every time the field is used, the `{PICKFIELD}` Placeholder shoudl be used. Inserting this placeholder will pop up the following dialog when the field is used:
+
+In this dialog, the user can pick a field to use. After the choice has been made, the value is used to complete the field value.
+
+### Unsupported but planned
+
 ````
-{PICKCHARS}, {PICKFIELD}, {HMACOTP}
+{HMACOTP}
+{TOPT}
 ````
