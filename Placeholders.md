@@ -39,7 +39,7 @@ Entry field placeholders allow for using the content of another field. MacPass s
 
 ### Environment Placeholder
 ````
-{ENV_DIRSEP}		Platform directory separator /. Note this is not : used in class Mac OS
+{ENV_DIRSEP}		Platform directory separator /. Note this is not : used in classic Mac OS
 {ENV_PROGRAMFILES_X86	Maps to /Applications
 ````
 
