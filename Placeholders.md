@@ -9,7 +9,7 @@ Placeholder will always get replaced before the value is used. Before you copy t
 Placeholders allow only to use values of the current entry. If you want to reference values of other entries you have to use [[Field References]]
 
 ## Supported Placeholders
-### Field references
+### Entry Field Placeholders
 MacPass supports the following set of references `{TITLE} {USERNAME} {URL} {PASSWORD} {NOTES} {S:Name}`. The `{S:Name}` placeholder is special, as it allows to use Custom fields. Name is the name of the field. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
 
 ### Group Placeholder
