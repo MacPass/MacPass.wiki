@@ -4,6 +4,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[Installation]]
 
 ## Basic use
+* [[Database Settings]]
 * TODO: [[Using a KeePass Database]]
 * [[Password generation]]
 * [[File Formats]]
@@ -12,6 +13,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * Global-[[Autotype]]
 * [[Placeholders]]
 * [[Field References]]
+* [[Templates]]
 * [[Merge and Synchronisation]]
 
 ## Plugins
