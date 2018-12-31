@@ -17,6 +17,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[Merge and Synchronisation]]
 
 ## Plugins
+* [[Plugins]]
 * [[MacPassHTTP]]
 
 ## Troubleshooting
