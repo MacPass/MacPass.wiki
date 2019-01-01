@@ -2,8 +2,10 @@ MacPass uses a Plugin-System to enable you to add custom functionality. Availabl
 
 ## Managing Plugins
 
-Plugin Settings
+MacPass offers an overview of plugins in the plugin preferences. A list of all plugins found by MacPass can be found there. Any errors while loading the plugins will be listed there. 
 
-## Installing/Removing Plugins
+## Adding and Removing Plugins
+
+Plugins 
 
 ## Discovering Plugins
