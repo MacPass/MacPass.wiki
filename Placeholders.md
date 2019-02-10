@@ -58,7 +58,7 @@ Some login systems require the user to select certain characters in a longer pas
 
 ### Field Picker
 
-If you need to insert another field but want the user to specify which one to use every time the field is used, the `{PICKFIELD}` Placeholder shoudl be used. Inserting this placeholder will pop up the following dialog when the field is used:
+If you need to insert another field but want the user to specify which one to use every time the field is used, the `{PICKFIELD}` Placeholder should be used. Inserting this placeholder will pop up the following dialog when the field is used:
 
 In this dialog, the user can pick a field to use. After the choice has been made, the value is used to complete the field value.
 
