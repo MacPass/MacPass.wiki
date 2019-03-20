@@ -1,15 +1,15 @@
-# First-time Setup
-The first time you open the app, you will see a welcome screen asking you to either create a KeePass database or open an existing one. Creating a new database will immediately kick you into the new database, while loading an existing one will bring you to a file picker where you can select the appropriate KeePass file. At the next screen, you will have the opportunity to enter your password and/or choose your keyfile.  
-![Screenshot of Welcome Screen](http://i.imgur.com/jB1nVlI.png)
+## First Launch
+The first time you open the app, you will see a welcome screen asking you to either create a KeePass database or open an existing one. Re-opening the app will also show you a list of your recent files. Creating a new database will create a default database for you, while loading an existing one will bring you to a file picker where you can select the appropriate KeePass file.
 
-## Creating your Database
-Click the "Create new Database" and you will be presented with a blank KeePass database, loaded with a few starter categories.  
-![Screenshot of blank database](http://i.imgur.com/UTSvdkn.png)
+<img width="683" alt="Screenshot 2019-03-20 at 14 02 35" src="https://user-images.githubusercontent.com/58428/54686232-13cd5480-4b19-11e9-98e5-aadc10a6d5f1.png">
 
-The database is not saved yet. You must save the database to complete the creation process.
+If you did choose to open an existing file, you will see the password and key file inputs to open you database.
+
+## Your First Database
+Click the "Create new Database" button and you will be presented with KeePass database preloaded with a couple of groups. The database is not saved yet but MacPass supports Autosave so the first time you change anything in that database, you will be presented with a password prompt to save the database. Alternatively, you can simply choose File > Save… in the the Menubar and the prompt will be displayed as well.
 
 ### First Save
-The first time saving your database, you will get a prompt to create a keyfile and/or password. If you wish to use a password, enter it in the top fields and confirm. **Remember this password!** If you forget the master password to your database, all of the information will be lost for good!  
+Before the database can be saved a password and/or key file is required. That's why MacPass will prompt you if nothing is set. If you wish to use a password, enter it in the top fields and confirm. **Remember this password!** If you forget the master password to your database, all of the information will be lost for good!  
 Similarly, to create a keyfile, click the "Generate Keyfile" button and save your keyfile somewhere on your computer. Don't lose this file if you decide to use a keyfile! Without it, the database cannot be opened.
 ![Picture of "No Password or Keyfile selected!" dialog box](http://i.imgur.com/PXLLt6A.png)
 
@@ -22,10 +22,8 @@ A keyfile is useful if you have a database that you sync with something like Dro
 
 
 
-## The First Database
-The first time you create a KeePass database in MacPass, you will be presented with an empty database.
 
-Open the "General" dropdown and you will see the five default groups. Entries can either be in "General" or in a subgroup.
+
 
 ## Entries
 ## Groups
