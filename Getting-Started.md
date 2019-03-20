@@ -18,14 +18,4 @@ Each authentication method has its upsides and downsides, but both can be used t
 
 Password protecting means that only someone who knows the password can open the file. This helps keep pesky intruders, siblings, and pets from viewing all of your information.
 
-A keyfile is useful if you have a database that you sync with something like Dropbox or Google Drive. You can put the database in the cloud, but keep a keyfile only on the devices you use (e.g. your phone, your laptop). Keyfiles do not change, and can be kept separate from the KeePass database.
-
-
-
-
-
-
-## Entries
-## Groups
-## Files
-## Saving
+A keyfile is useful if you have a database that you sync with something like Dropbox or Google Drive. You can put the database in the cloud, but keep a key file only on the devices you use (e.g. your phone, your laptop). Key files do not change, and can be kept separate from the KeePass database.
