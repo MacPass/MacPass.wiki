@@ -6,6 +6,7 @@ The details about what's working and what's not in MacPass can be found at the [
 ## Basic use
 * [[Database Settings]]
 * [[Getting Started]]
+* [[Entries and Groups]]
 * [[Password generation]]
 * [[File Formats]]
 
