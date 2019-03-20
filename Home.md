@@ -4,8 +4,8 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[Installation]]
 
 ## Basic use
-* [[Database Settings]]
 * [[Getting Started]]
+* [[Database Settings]]
 * [[Entries and Groups]]
 * [[Password generation]]
 * [[File Formats]]
