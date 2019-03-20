@@ -6,7 +6,7 @@ The first time you open the app, you will see a welcome screen asking you to eit
 If you did choose to open an existing file, you will see the password and key file inputs to open you database.
 
 ## Your First Database
-Click the "Create new Database" button and you will be presented with KeePass database preloaded with a couple of groups. The database is not saved yet but MacPass supports Autosave so the first time you change anything in that database, you will be presented with a password prompt to save the database. Alternatively, you can simply choose File > Save… in the the Menubar and the prompt will be displayed as well.
+Click the **Create new Database** button and you will be presented with KeePass database preloaded with a couple of groups. The database is not saved yet but MacPass supports Autosave so the first time you change anything in that database, you will be presented with a password prompt to save the database. Alternatively, you can simply choose **File > Save…** in the the Menubar and the prompt will be displayed as well.
 
 ### First Save
 Before the database can be saved a password and/or key file is required. That's why MacPass will prompt you if nothing is set. If you wish to use a password, enter it in the top fields and confirm. **Remember this password!** If you forget the master password to your database, all of the information will be lost for good!  
