@@ -22,6 +22,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[MacPassHTTP]]
 
 ## Troubleshooting
+* [[WHY_DO_I_SEE_STRANGE_TITLES_EVERYWHERE]]
 * [[Error Codes]]
 * [[FAQ]]
 
