@@ -6,6 +6,5 @@ To launch MacPass in German:
 
     /Applications/MacPass.app/Contents/MacOS/./MacPass -AppleLanguages "(de)"
 
-<a id="fn1">1:</a> [Change Language for a Single Application](https://support.apple.com/guide/mac-help/change-language-region-apps-preferences-mac-mchlddb13d65/10.15/mac/10.15)
-
+<a id="fn1">1:</a> [Change Language & Region Apps preferences on Mac](https://support.apple.com/guide/mac-help/change-language-region-apps-preferences-mac-mchlddb13d65/10.15/mac/10.15)<br>
 <a id="fn2">2:</a> [Testing Specific Languages and Regions](https://developer.apple.com/library/archive/documentation/MacOSX/Conceptual/BPInternational/TestingYourInternationalApp/TestingYourInternationalApp.html#//apple_ref/doc/uid/10000171i-CH7-SW2)
