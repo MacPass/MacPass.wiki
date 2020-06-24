@@ -52,7 +52,7 @@ Legend:
   * ✅ Attachments (display, export, add, remove)
   * ✅ Drag'n'Drop of attachments
     * ✅ drag in
-    * ❌ drag out
+    * ✅ drag out
   * ✅ Autotype (display, edit, use)
   * ✅ Autotype Window Associations (display, edit, use)
   * ✅ Referenced Fields (evaluate on view, evaluate on copy)
@@ -63,7 +63,8 @@ Legend:
 * ✅ Merge/Synchronise Databases
 
 ### UI
-* ✅ Drag'n'Drop of single groups and single entries.
+* ✅ Drag'n'Drop of groups and entries inside a database.
+* ✅ Drag'n'Drop of groups and entries between databases.
 * ✅ Double click to quick copy entry values (Username,Password,URL)
 * ✅ Hide/Show entry columns
 * ✅ Copy custom fields via context menu
