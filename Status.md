@@ -16,7 +16,7 @@ Legend:
   * ✅ Load/Save KDBX 4
 * Encryption
   * ✅ AES
-  * ❌ Salas20
+  * ❌ Salsa20
   * ✅ ChaCha20
   * ✅ TwoFish
 * Database
