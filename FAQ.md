@@ -1,3 +1,7 @@
+## MacPass does not display my [Password|Username|URL|…] anymore
+
+You might not see all the details of an entry in the Inspector (that's the view to the right). This might happen, if the window is too small to show all details. In this case, you can scroll to the desired fields in the inspector view.
+
 ## Does MacPass store my Password and Keyfile in Memory?
 
 No. MacPass will never save the raw data of the key file or your password as plain text in memory. MacPass does however store a hash created from the password and key file in memory. Knowing the hash does not compromise the password and/or key file. The hash is always encrypted in memory to harden the security. This hash is not used as the encryption or decryption key. Before the hash is used as the decryption key, a key derivation with the parameters stored in the database is performed to generate the final decryption key. If MacPass would not store the hash in memory, it would need to ask for it every time the file is written (e.g. on Autosave or when locking the database). For the implementation details you can refer to [KPKCompositeKey.h](https://github.com/MacPass/KeePassKit/blob/master/KeePassKit/Keys/KPKCompositeKey.m).
