@@ -15,6 +15,7 @@ The details about what's working and what's not in MacPass can be found at the [
 * [[Autotype-Commands]]
 * [[Placeholders]]
 * [[Field References]]
+* [[One Time Passwords]] (e.g. for two factor authentication)
 * [[Templates]]
 * [[Merge and Synchronisation]]
 
