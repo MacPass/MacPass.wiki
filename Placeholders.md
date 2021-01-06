@@ -12,7 +12,17 @@ Placeholders allow only to use values of the current entry. If you want to refer
 
 ### Entry Field Placeholders
 
-Entry field placeholders allow for using the content of another field. MacPass supports the following set of entry field placeholders: `{TITLE} {USERNAME} {URL} {PASSWORD} {NOTES} {S:Name}`. The `{S:Name}` placeholder is special, as it allows to use Custom fields. Name is the name of the field. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
+Entry field placeholders allow for using the content of another field. MacPass supports the following set of entry field placeholders:
+````
+{TITLE}		Title of the entry
+{USERNAME}	Username of the entry
+{URL}		URL of the entry
+{PASSWORD}	Password of the entry
+{NOTES}		Notes of the entry
+{UUID}		UUID String of the entry (e.g. 90E4DA50-87F6-41C2-9A7D-20F5DFE0159F)
+{S:FieldName}
+````
+The `{S:FieldName}` placeholder is special, as it allows to use custom fields. FiledName is the name of the field. If you want to use a placeholder for the custom field named `Question 1` you can reference it with `{S:Question 1}`
 
 ### Group Placeholder
 ````
@@ -62,9 +72,12 @@ If you need to insert another field but want the user to specify which one to us
 
 In this dialog, the user can pick a field to use. After the choice has been made, the value is used to complete the field value.
 
-### Unsupported but planned
+### One Time Passwords
 
-````
-{HMACOTP}
-{TOPT}
-````
+#### HMAC One Time Passwords
+
+You can setup an entry to support HMAC base one time password. To do so, you need to have the special attributes set for the entry. If those are present, you can use `{HMACOTP}` to insert a HMAC-One-Time-Password. When this placeholder is used in Autotype, it will increment the counter. So please be aware of side effects!
+
+#### Time One Time Password
+
+If you have set the appropriate attributes for an entry, you can use `{TIMEOTP}` or `{TOTP}` to insert the current Time-One-Time-Password. Using this has no side effects, since the value is calculated based on the current system clock!
