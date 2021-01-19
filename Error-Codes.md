@@ -44,6 +44,10 @@
 
 ## "The password and/or the keyfile is wrong (1032)"
 
-<img width="513" alt="Password lock screen where the database is selected as the key file" src="https://user-images.githubusercontent.com/58428/46199682-ee9d1d80-c30f-11e8-8824-6ee86f0a14cb.png">
+<img alt="Password lock screen where the database is selected as the key file" src="https://user-images.githubusercontent.com/58428/105075046-84cd5280-5a89-11eb-8f4b-b181344faf6b.png">
 
-This error can be caused when you try to use a keypass _database_ as a _keyfile_. The keyfile **is not** the database, it's a file used as a key to unlock a database. Click the "X" button to remove the reference to the keyfile, and then click "Unlock".
+<img alt="Password lock screen where another database is selected as the key file" src="https://user-images.githubusercontent.com/58428/105075052-86971600-5a89-11eb-821b-247b4ed0fc6a.png">
+
+This error can be caused when you try to use a keepass _database_ as a _keyfile_. The keyfile **is not** the database, it's a file used as a key to unlock a database. This file should not change. If it does, you will be unable to open your database! Click the "X" button to remove the reference to the keyfile, and then click "Unlock".
+
+MacPass will now warn you, if you attempt to use the database file or another database file as the keyfile.
