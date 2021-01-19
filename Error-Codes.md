@@ -1,47 +1,48 @@
 |Code|Type|Decription|
 |----|----|----------|
-|1000|```KPKErrorNoData```                            | No data given |
-|1001|```KPKErrorUnknownFileFormat```                 | The file format is unknown |
-|1002|```KPKErrorEncryptionFailed```                  | Failed to encrypt the data |
-|1003|```KPKErrorAESEncryptionFailed```               | Failed to encrypt the data using AES |
-|1004|```KPKErrorDecryptionFailed```                  | Failed to decrypt the data stream |
-|1005|```KPKErrorAESDecryptionFailed```               | Failed to decrypt the file using AES |
-|1006|```KPKErrorKdbxKeyUnsupportedVersion```         | The XML-Keyfile is an usupported version |
-|1007|```KPKErrorKdbxKeyKeyElementMissing```          | The XML-Keyfile has no key element |
-|1008|```KPKErrorKdbxKeyDataElementMissing```         | The XML-Keyfile has no data element |
-|1009|```KPKErrorKdbxKeyDataParsingError```           | The XML-data element couldn't be parsed |
-|1010|```KPKErrorUnsupportedDatabaseVersion```        | The database version is to high/low |
-|1011|```KPKErrorUnsupportedCipher```                 | The header specifies a unsupported and/or wrong chipher methed |
-|1012|```KPKErrorUnsupportedKeyDerivation```          | The header specifies an unsupported and/or wrong key derivation method |
-|1013|```KPKErrorKeyDerivationFailed```               | The key derivation failed |
-|1014|```KPKErrorWrongIVVectorSize```                 | The header has a wrong size of the IV vector for the specified cipher |
-|1015|```KPKErrorUnsupportedCompressionAlgorithm```   | The header specifies an unsupporte and/or wrong compressoing algorithm |
-|1016|```KPKErrorUnsupportedRandomStream```           | The header specifies an unsupporte stream or it's corrupted |
-|1017|```KPKErrorPasswordAndOrKeyfileWrong```         | Password and or keyfile is wrong |
-|1018|```KPKErrorIntegrityCheckFailed```              | The startbytes in the header aren't matching the AES stream-start |
-|1019|```KPKErrorKdbxHeaderHashVerificationFailed```  | The header hash does not match the one provieded in the database |
+|1000|```KPKErrorAESDecryptionFailed```               | Failed to decrypt the file using AES |
+|1001|```KPKErrorAESEncryptionFailed```               | Failed to encrypt the data using AES |
+|1002|```KPKErrorAttributeKeyValidationFailed```      | Validation of attribute key failed |
+|1003|```KPKErrorDecryptionFailed```                  | Failed to decrypt the data stream |
+|1004|```KPKErrorEncryptionFailed```                  | Failed to encrypt the data |
+|1005|```KPKErrorIntegrityCheckFailed```              | The startbytes in the header aren't matching the AES stream-start |
+|1006|```KPKErrorKdbCorruptTree```                    | Tree sturcture is corrupted |
+|1007|```KPKErrorKdbHeaderTruncated```                | The header (and thus the file) was truncated |
+|1008|```KPKErrorKdbInvalidFieldSize```               | KDB Invalid field size |
+|1009|```KPKErrorKdbInvalidFieldType```               | KDB Invalid field type |
+|1010|```KPKErrorKdbxCorruptedContentStream```        | The content data was corrupted (KDBX3.1) |
+|1011|```KPKErrorKdbxCorruptedEncryptionStream```     | The encrypted data was corrupted (KDBX4) |
+|1012|```KPKErrorKdbxCorruptedInnerHeader```          | the inner header is corrupted |
+|1013|```KPKErrorKdbxCorrutpedPublicCustomData```     | The custom data stored in the header is corrupted |
+|1014|```KPKErrorKdbxGroupElementMissing```           | no Group element found |
+|1015|```KPKErrorKdbxHeaderHashVerificationFailed```  | The header hash does not match the one provieded in the database |
+|1016|```KPKErrorKdbxInvalidHeaderFieldSize```        | KDBX Header field size missmatch |
+|1017|```KPKErrorKdbxInvalidHeaderFieldType```        | KDBX Header field type unknown |
+|1018|```KPKErrorKdbxInvalidInnerHeaderFieldType```   | invalid field type in the inner header |
+|1019|```KPKErrorKdbxInvalidKeyDerivationData```      | The key derivation header data is invalid |
 |1020|```KPKErrorKdbxKeePassFileElementMissing```     | the Keepass root element is missing |
-|1021|```KPKErrorKdbxRootElementMissing```            | The root Elemetn is missing; |
-|1022|```KPKErrorKdbxMetaElementMissing```            | The root element has no meta entry |
-|1023|```KPKErrorKdbxGroupElementMissing```           | no Group element found |
-|1024|```KPKErrorKdbxInvalidHeaderFieldSize```        | KDBX Header field size missmatch |
-|1025|```KPKErrorKdbxInvalidHeaderFieldType```        | KDBX Header field type unknown |
-|1026|```KPKErrorKdbxInvalidKeyDerivationData```      | The key derivation header data is invalid |
-|1027|```KPKErrorKdbxCorrutpedPublicCustomData```     | The custom data stored in the header is corrupted |
-|1028|```KPKErrorKdbxCorruptedEncryptionStream```     | The encrypted data was corrupted (KDBX4) |
-|1029|```KPKErrorKdbxCorruptedContentStream```        | The content data was corrupted (KDBX3.1) |
-|1030|```KPKErrorKdbxCorruptedInnerHeader```          | the inner header is corrupted |
-|1031|```KPKErrorKdbxInvalidInnerHeaderFieldType```   | invalid field type in the inner header |
-|1032|```KPKErrorKdbHeaderTruncated```                | The header (and thus the file) was truncated |
-|1033|```KPKErrorKdbInvalidFieldType```               | KDB Invalid field type |
-|1034|```KPKErrorKdbInvalidFieldSize```               | KDB Invalid field size |
-|1035|```KPKErrorKdbCorruptTree```                    | Tree sturcture is corrupted |
-|1036|```KPKErrorKdbxMalformedXmlStructure```         | KDBX XML file has malformed structure |
-|1037|```KPKErrorAttributeKeyValidationFailed```      | Validation of attribute key failed |
-|1038|```KPKErrorWindowTitleFormatValidationFailed``` | The Window title for autotype is not supported |
-|1039|```KPKErrorNoKeyData```                         | The key file does not contain any data |
+|1021|```KPKErrorKdbxKeyDataCorrupted```              | The XML-data did not matcht the hash and is considered corrupted |
+|1022|```KPKErrorKdbxKeyDataElementMissing```         | The XML-Keyfile has no data element |
+|1023|```KPKErrorKdbxKeyDataParsingError```           | The XML-data element couldn't be parsed |
+|1024|```KPKErrorKdbxKeyKeyElementMissing```          | The XML-Keyfile has no key element |
+|1025|```KPKErrorKdbxKeyUnsupportedVersion```         | The XML-Keyfile is an usupported version |
+|1026|```KPKErrorKdbxMalformedXmlStructure```         | KDBX XML file has malformed structure |
+|1027|```KPKErrorKdbxMetaElementMissing```            | The root element has no meta entry |
+|1028|```KPKErrorKdbxRootElementMissing```            | The root Elemetn is missing; |
+|1029|```KPKErrorKeyDerivationFailed```               | The key derivation failed |
+|1030|```KPKErrorNoData```                            | No data given
+|1031|```KPKErrorNoKeyData```                         | The key file does not contain any data |
+|1032|```KPKErrorPasswordAndOrKeyfileWrong```         | Password and or keyfile is wrong |
+|1033|```KPKErrorUnknownFileFormat```                 | The file format is unknown |
+|1034|```KPKErrorUnsupportedCipher```                 | The header specifies a unsupported and/or wrong chipher methed |
+|1035|```KPKErrorUnsupportedCompressionAlgorithm```   | The header specifies an unsupporte and/or wrong compressoing algorithm |
+|1036|```KPKErrorUnsupportedDatabaseVersion```        | The database version is to high/low |
+|1037|```KPKErrorUnsupportedKeyDerivation```          | The header specifies an unsupported and/or wrong key derivation method |
+|1038|```KPKErrorUnsupportedRandomStream```           | The header specifies an unsupporte stream or it's corrupted |
+|1039|```KPKErrorWindowTitleFormatValidationFailed``` | The Window title for autotype is not supported |
+|1040|```KPKErrorWrongIVVectorSize```                 | The header has a wrong size of the IV vector for the specified cipher |
 
-## "The password and/or the keyfile is wrong (1017)"
+## "The password and/or the keyfile is wrong (1032)"
 
 <img width="513" alt="Password lock screen where the database is selected as the key file" src="https://user-images.githubusercontent.com/58428/46199682-ee9d1d80-c30f-11e8-8824-6ee86f0a14cb.png">
 
