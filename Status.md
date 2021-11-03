@@ -8,12 +8,13 @@ Legend:
 ### Data handling
 * Open/Save Kdbx and Kdb databases.
   * ✅ Load database with only keyfile, key and password, only password.
-  * ✅ Support keyfile formats. (KeePass 2 XML, KeePass 1 binary, arbitrary)
+  * ✅ Support keyfile formats. (KeePass 2 XML V1 and V2, KeePass 1 binary, arbitrary)
   * ✅ Export as Keepass XML
   * ✅ Import from Keepass XML
-  * ✅  Save KDB as KDBX
+  * ✅ Save KDB as KDBX
   * ✅ Save KDBX as KDB
   * ✅ Load/Save KDBX 4
+  * ✅ Load/Save KDBX 4.1
 * Encryption
   * ✅ AES
   * ❌ Salsa20
@@ -36,6 +37,7 @@ Legend:
   * ✅ Edit notes
   * ✅ Edit search parameters
   * ✅ Edit default Autotype parameter
+  * ✅ Edit tags
 * Entries
   * ✅ Add/Remove/Move
   * ✅ Add via Template
@@ -48,7 +50,7 @@ Legend:
     * ✅ Dowload Fav-Icons
     * ✅ Drag in-custom Icons
   * ✅ Edit, Add, Remove custom fields
-  * ✅  Edit protection of custom fields
+  * ✅ Edit protection of custom fields
   * ✅ Attachments (display, export, add, remove)
   * ✅ Drag'n'Drop of attachments
     * ✅ drag in
@@ -57,6 +59,7 @@ Legend:
   * ✅ Autotype Window Associations (display, edit, use)
   * ✅ Referenced Fields (evaluate on view, evaluate on copy)
     * ❌ Reference Wizzard
+  * ✅ Support for HmacOTP, TimeOTP (Steam, RFC and Custom)
 * ✅ Clear pasteboard on quit/after timeout
 * ✅ Search for Username/Title/Url/Password/Notes/Custom Fields/Duplicate Passwords/Expired Entries
 * ❌ Support read-only mode on locked databases (via .lock file)
