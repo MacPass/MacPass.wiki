@@ -2,31 +2,25 @@ MacPass allows you to read and write Keepass KDB and KDBX databases. Below there
 
 ## Features
 
-|Feature                       |KBD           |KDBX 3|KDBX 4|KDBX 4.1|
-|------------------------------|--------------|------|------|--------|
-|Groups                        | ✅           | ✅   | ✅   | ✅    |
-|Group Icon                    | ✅           | ✅   | ✅   | ✅    |
-|Custom Group Icon             | 🚫[^1] ✅[^2] | ✅   | ✅   | ✅    |
-|Custom Icon Name              | 🚫           | 🚫   | 🚫   | ✅    |
-|Custom Icon Name              | 🚫           | 🚫   | 🚫   | ✅    |
-|Group Name                    | ✅           | ✅   | ✅   | ✅    |
-|Group Expiration Date         | ✅ Date only | ✅ Date and separate expires attribute | ✅ | ✅ |
-|Group Notes                   | ✅           | ✅   | ✅   | ✅    |
-|Exclude Group from Search     | 🚫           | ✅   | ✅   | ✅    |
-|Exclude Group from Autotype   | 🚫           | ✅   | ✅   | ✅    |
-|Entries                       | ✅ Not in Root Group| ✅   | ✅    |
-|Entry Title                   | ✅           | ✅   | ✅   | ✅    |
-|Entry Icon                    | ✅           | ✅   | ✅   | ✅    |
-|Entry Tags                    | 🚫           | ✅   | ✅   | ✅    |
-|Custom Entry Icon             | 🚫<br>✅ for KeePassX, KeePassXC and MacPass | ✅ | ✅ | ✅ |
-|Entry URL                     | ✅           | ✅   | ✅   | ✅    |
-|Entry Password                | ✅           | ✅   | ✅   | ✅    |
-|Disable Entry Password Quality| 🚫           | 🚫   | 🚫   | ✅    |
-|Entry Expiration Date         | ✅ Date only | ✅ Date and separate expires attribute| ✅   | ✅    |
-|Exclude Entry from Search     | 🚫           | ✅   | ✅   | ✅    |
-|Exclude Entry from Autotype   | 🚫           | ✅   | ✅   | ✅    |
+|Feature|KBD|KDBX|
+|-------|---|----|
+|Groups| ✅ | ✅ |
+|Group Icon| ✅ | ✅ |
+|Custom Group Icon| 🚫<br>✅ for KeePassX, KeePassXC and MacPass | ✅ |
+|Group Name| ✅ | ✅ |
+|Group Expiration Date| ✅ Date only | ✅ Date and separate expires attribute |
+|Group Notes| ✅ | ✅ |
+|Exclude Group from Search| 🚫 | ✅ |
+|Exclude Group from Autotype| 🚫 | ✅ |
+|Entries| ✅ Not in Root Group | ✅ |
+|Entry Title| ✅ | ✅ |
+|Entry Icon| ✅ | ✅ |
+|Custom Entry Icon| 🚫<br>✅ for KeePassX, KeePassXC and MacPass | ✅ |
+|Entry URL| ✅ | ✅ |
+|Entry Password| ✅ | ✅ |
+|Entry Expiration Date| ✅ Date only| ✅ Date and separate expires attribute|
+|Exclude Entry from Search| 🚫 | ✅ |
+|Exclude Entry from Autotype| 🚫 | ✅ |
 
-[^1]: test
-[^2]: for KeePassX, KeePassXC and MacPass
 
 KDBX now comes in two versions. KDBX3.1 and KDBX4.
