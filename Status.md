@@ -37,7 +37,7 @@ Legend:
   * ✅ Edit notes
   * ✅ Edit search parameters
   * ✅ Edit default Autotype parameter
-  * ✅ Edit tags
+  * ❌ Edit tags
 * Entries
   * ✅ Add/Remove/Move
   * ✅ Add via Template
@@ -47,6 +47,7 @@ Legend:
   * ❌ Edit background color
   * ✅ Edit title, username, password, URL, notes, icon
     * ✅ Display, edit custom icon
+    * ❌ Display and edit custom icon names
     * ✅ Dowload Fav-Icons
     * ✅ Drag in-custom Icons
   * ✅ Edit, Add, Remove custom fields
