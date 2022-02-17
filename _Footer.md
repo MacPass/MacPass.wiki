@@ -1,4 +1,4 @@
- If you want to add TOTP in MacPass you can use the opt custom field or you can use the wizzard in MacPass which you can access by opening it via the drop down besides the "add custom field" button.
+ If you want to add TOTP in MacPass (v0.8.1+ only!) you can use the opt custom field or you can use the wizzard in MacPass which you can access by opening it via the drop down besides the "add custom field" button.
 
 ![](https://user-images.githubusercontent.com/58428/152532943-d3a86212-8438-4216-a767-69bc962e88a4.png)
 
