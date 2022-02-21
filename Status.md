@@ -28,7 +28,6 @@ Legend:
   * ✅ Recycle Bin (enable, disable, select, empty)
   * ✅ History (display, edit, restore, create)
   * ✅ Template Group (select, display)
-  * ⚠️ Protection settings for default values. Keepass dropped this feature so MacPass did too
 * ✅ Undo/Redo on all supported group/entry edit operations
 * Groups
   * ✅ Add/Remove/Move
@@ -37,7 +36,7 @@ Legend:
   * ✅ Edit notes
   * ✅ Edit search parameters
   * ✅ Edit default Autotype parameter
-  * ❌ Edit tags
+  * ✅ Edit tags
 * Entries
   * ✅ Add/Remove/Move
   * ✅ Add via Template
@@ -83,4 +82,3 @@ Legend:
 
 ### Extensions
 * ✅ Plugin-System
-  * [MacPassHTTP](https://github.com/MacPass/MacPassHTTP) (KeepassHTTP Port)
