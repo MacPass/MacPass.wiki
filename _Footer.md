@@ -2,6 +2,6 @@
 
 ![](https://user-images.githubusercontent.com/58428/152532943-d3a86212-8438-4216-a767-69bc962e88a4.png)
 
-The a wizzard pops up and you can add you URL there
+The a wizard pops up and you can add you URL there
 
 ![](https://user-images.githubusercontent.com/58428/152532956-22e86c77-6d93-4221-8733-2acaa876615b.png)
