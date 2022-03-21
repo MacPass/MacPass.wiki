@@ -74,6 +74,8 @@ In this dialog, the user can pick a field to use. After the choice has been made
 
 ### One Time Passwords
 
+Below is just a quick overview. To get more details, please see [[One Time Passwords]]
+
 #### HMAC One Time Passwords
 
 You can setup an entry to support HMAC base one time password. To do so, you need to have the special attributes set for the entry. If those are present, you can use `{HMACOTP}` to insert a HMAC-One-Time-Password. When this placeholder is used in Autotype, it will increment the counter. So please be aware of side effects!
